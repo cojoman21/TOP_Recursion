@@ -1,0 +1,52 @@
+{
+  "name": "top_recursion",
+  "version": "1.0.0",
+  "description": "Project for TOP: Recursion",
+  "homepage": "https://github.com/cojoman21/TOP_Recursion#readme",
+  "bugs": {
+    "url": "https://github.com/cojoman21/TOP_Recursion/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cojoman21/TOP_Recursion.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "fibonacci.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "ansi-styles": "^4.3.0",
+    "chalk": "^4.1.2",
+    "ci-info": "^4.5.0",
+    "color-convert": "^2.0.1",
+    "color-name": "^1.1.4",
+    "escape-string-regexp": "^2.0.0",
+    "expect": "^30.5.2",
+    "graceful-fs": "^4.2.12",
+    "has-flag": "^4.0.0",
+    "jest-diff": "^30.5.2",
+    "jest-matcher-utils": "^30.5.2",
+    "jest-message-util": "^30.5.1",
+    "jest-mock": "^30.5.2",
+    "jest-regex-util": "^30.5.0",
+    "jest-util": "^30.5.1",
+    "js-tokens": "^4.0.0",
+    "picocolors": "^1.1.1",
+    "picomatch": "^4.0.7",
+    "pretty-format": "^30.5.1",
+    "slash": "^3.0.0",
+    "stack-utils": "^2.0.6",
+    "supports-color": "^7.2.0",
+    "undici-types": "^8.9.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.9",
+    "@babel/preset-env": "^8.1.5",
+    "@types/jest": "^30.0.0",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
+  }
+}
